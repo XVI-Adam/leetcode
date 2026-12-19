@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="180" viewBox="0 0 520 180" role="img" aria-label="Solutions per week, last 12 weeks">
+<title>Solutions per week, last 12 weeks</title>
+<g font-family="system-ui,-apple-system,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="11">
+<path d="" fill="#338ced"><title>Week of Sep 27: 0</title></path>
+<text x="29" y="168" text-anchor="middle" fill="#9c9c9c">Sep 27</text>
+<path d="" fill="#338ced"><title>Week of Oct 4: 0</title></path>
+<path d="" fill="#338ced"><title>Week of Oct 11: 0</title></path>
+<path d="" fill="#338ced"><title>Week of Oct 18: 0</title></path>
+<path d="" fill="#338ced"><title>Week of Oct 25: 0</title></path>
+<path d="" fill="#338ced"><title>Week of Nov 1: 0</title></path>
+<path d="M267,152V26Q267,22 271,22H291Q295,22 295,26V152Z" fill="#338ced"><title>Week of Nov 8: 6</title></path>
+<text x="281" y="17" text-anchor="middle" fill="#efefef" font-weight="600">6</text>
+<text x="281" y="168" text-anchor="middle" fill="#9c9c9c">Nov 8</text>
+<path d="" fill="#338ced"><title>Week of Nov 15: 0</title></path>
+<path d="" fill="#338ced"><title>Week of Nov 22: 0</title></path>
+<path d="" fill="#338ced"><title>Week of Nov 29: 0</title></path>
+<path d="" fill="#338ced"><title>Week of Dec 6: 0</title></path>
+<path d="M477,152V26Q477,22 481,22H501Q505,22 505,26V152Z" fill="#338ced"><title>Week of Dec 13: 6</title></path>
+<text x="491" y="17" text-anchor="middle" fill="#efefef" font-weight="600">6</text>
+<text x="491" y="168" text-anchor="middle" fill="#9c9c9c">This week</text>
+<line x1="8" y1="152" x2="512" y2="152" stroke="#474747" stroke-width="1"/>
+</g>
+</svg>

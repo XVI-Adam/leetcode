@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="222" viewBox="0 0 520 222" role="img" aria-label="Problems solved per topic">
+<title>Problems solved per topic</title>
+<g font-family="system-ui,-apple-system,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="12">
+<text x="125" y="25" text-anchor="end" fill="#191919">Arrays &amp; Hashing</text>
+<path d="M137,14H446Q450,14 450,18V24Q450,28 446,28H137Z" fill="#257de0"/>
+<text x="456" y="25" fill="#666666" style="font-variant-numeric:tabular-nums">3</text>
+<text x="125" y="51" text-anchor="end" fill="#191919">Linked List</text>
+<path d="M137,40H342Q346,40 346,44V50Q346,54 342,54H137Z" fill="#257de0"/>
+<text x="352" y="51" fill="#666666" style="font-variant-numeric:tabular-nums">2</text>
+<text x="125" y="77" text-anchor="end" fill="#191919">Trees</text>
+<path d="M137,66H342Q346,66 346,70V76Q346,80 342,80H137Z" fill="#257de0"/>
+<text x="352" y="77" fill="#666666" style="font-variant-numeric:tabular-nums">2</text>
+<text x="125" y="103" text-anchor="end" fill="#191919">Graphs</text>
+<path d="M137,92H237Q241,92 241,96V102Q241,106 237,106H137Z" fill="#257de0"/>
+<text x="247" y="103" fill="#666666" style="font-variant-numeric:tabular-nums">1</text>
+<text x="125" y="129" text-anchor="end" fill="#191919">Heap / Priority Queue</text>
+<path d="M137,118H237Q241,118 241,122V128Q241,132 237,132H137Z" fill="#257de0"/>
+<text x="247" y="129" fill="#666666" style="font-variant-numeric:tabular-nums">1</text>
+<text x="125" y="155" text-anchor="end" fill="#191919">Sliding Window</text>
+<path d="M137,144H237Q241,144 241,148V154Q241,158 237,158H137Z" fill="#257de0"/>
+<text x="247" y="155" fill="#666666" style="font-variant-numeric:tabular-nums">1</text>
+<text x="125" y="181" text-anchor="end" fill="#191919">Stack</text>
+<path d="M137,170H237Q241,170 241,174V180Q241,184 237,184H137Z" fill="#257de0"/>
+<text x="247" y="181" fill="#666666" style="font-variant-numeric:tabular-nums">1</text>
+<text x="125" y="207" text-anchor="end" fill="#191919">Two Pointers</text>
+<path d="M137,196H237Q241,196 241,200V206Q241,210 237,210H137Z" fill="#257de0"/>
+<text x="247" y="207" fill="#666666" style="font-variant-numeric:tabular-nums">1</text>
+<line x1="137" y1="8" x2="137" y2="216" stroke="#c2c2c2" stroke-width="1"/>
+</g>
+</svg>
